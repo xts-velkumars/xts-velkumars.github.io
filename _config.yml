@@ -1,0 +1,32 @@
+title: Velkumar Santhanaraj
+description: >-
+  Practical engineering notes on .NET, Azure and AI: architecture, security
+  and working code from 20+ years of building enterprise software.
+url: "https://xts-velkumars.github.io"
+baseurl: ""
+lang: en
+timezone: Asia/Kolkata
+
+author:
+  name: Velkumar Santhanaraj
+
+github_username: xts-velkumars
+
+theme: minima
+
+permalink: /:title/
+show_excerpts: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+header_pages:
+  - about.md
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
