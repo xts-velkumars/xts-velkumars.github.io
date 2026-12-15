@@ -2,7 +2,7 @@
 layout: post
 title: "Tool calling, MCP or Skills: choosing the right integration for a .NET AI feature"
 description: "One invoice feature built three ways in .NET 10, as function tools, an MCP server and an Agent Skill, with Microsoft Agent Framework 1.29.0, measured token by token."
-date: 2026-12-15 18:00:00 +0530
+date: 2026-12-15 12:00:00 +0530
 tags: [dotnet, csharp, ai, mcp, agents, architecture]
 image: /assets/images/2026/tools-mcp-skills.png
 ---
