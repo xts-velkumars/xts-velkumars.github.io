@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "Tool calling, MCP or Skills: choosing the right integration for a .NET AI feature"
-description: "One invoice feature built three ways in .NET 10, as function tools, an MCP server and an Agent Skill, with Microsoft Agent Framework 1.29.0, measured token by token."
+description: "One invoice feature built three ways in .NET 11, as function tools, an MCP server and an Agent Skill, with Microsoft Agent Framework 1.29.0, measured token by token."
 date: 2026-12-15 12:00:00 +0530
 tags: [dotnet, csharp, ai, mcp, agents, architecture]
 image: /assets/images/2026/tools-mcp-skills.png
 ---
 
-A .NET team adding an AI feature now has three ways to give the model what it needs: function tools, an MCP server, or an Agent Skill. They are often presented as competitors. They are not. Tools and MCP give the model **capabilities**, Skills give it **know-how**, and the real decision is about who owns the code, who else needs it, and what you pay in context on every request. This article builds one feature all three ways in .NET 10 and measures the difference.
+A .NET team adding an AI feature now has three ways to give the model what it needs: function tools, an MCP server, or an Agent Skill. They are often presented as competitors. They are not. Tools and MCP give the model **capabilities**, Skills give it **know-how**, and the real decision is about who owns the code, who else needs it, and what you pay in context on every request. This article builds one feature all three ways in .NET 11 and measures the difference.
 
 ## The problem: one feature, three integration styles
 
@@ -28,7 +28,7 @@ The first is a job for code. The second is a job for instructions. Most confusio
 
 | Component | Version | Notes |
 | --- | --- | --- |
-| [.NET](https://devblogs.microsoft.com/dotnet/announcing-dotnet-10/) | 10.0 (SDK 10.0.116) | LTS |
+| [.NET](https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/) | 11.0 (SDK 11.0.101) | STS, released 10 November 2026. The sample was first written on .NET 10 LTS; the code and the token counts are the same on both |
 | [Microsoft Agent Framework](https://www.nuget.org/packages/Microsoft.Agents.AI) (`Microsoft.Agents.AI`) | 1.29.0 | Released 7 December 2026. Includes the Agent Skills provider |
 | [Microsoft.Extensions.AI](https://www.nuget.org/packages/Microsoft.Extensions.AI) | 11.1.0 | `IChatClient`, `AIFunctionFactory` |
 | [ModelContextProtocol](https://www.nuget.org/packages/ModelContextProtocol) (C# SDK) | 2.4.1 | Same SDK as the [previous article](/building-a-production-ready-mcp-server-in-dotnet/) |
@@ -267,5 +267,6 @@ The complete sample, with tests that run without an API key, is in [dotnet-agent
 - [Microsoft.Agents.AI on NuGet](https://www.nuget.org/packages/Microsoft.Agents.AI)
 - [Microsoft.Extensions.AI on NuGet](https://www.nuget.org/packages/Microsoft.Extensions.AI)
 - [MCP C# SDK on GitHub](https://github.com/modelcontextprotocol/csharp-sdk)
+- [Announcing .NET 11](https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/) (.NET Blog)
 - [Microsoft.ML.Tokenizers on NuGet](https://www.nuget.org/packages/Microsoft.ML.Tokenizers)
 - [Building a production-ready MCP server in .NET](/building-a-production-ready-mcp-server-in-dotnet/) (previous article)
